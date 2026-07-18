@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://beaxm3gs7hiyp"]
+
+[ext_resource type="Texture2D" uid="uid://cwplebdatiaql" path="res://images.jpg" id="1_7dofl"]
+
+[node name="Node2D" type="Node2D" unique_id=738063902]
+
+[node name="Background" type="TextureRect" parent="." unique_id=675494624]
+offset_left = 9.0
+offset_right = 1081.0
+offset_bottom = 844.0
+stretch_mode = 3
+
+[node name="Images" type="Sprite2D" parent="." unique_id=1057179483]
+position = Vector2(577, 320)
+scale = Vector2(2.064982, 1.1489171)
+texture = ExtResource("1_7dofl")
+
+[node name="Title" type="RichTextLabel" parent="." unique_id=599048993]
+offset_left = -8.0
+offset_top = -18.0
+offset_right = 1107.0
+offset_bottom = 472.0
+theme_override_colors/default_color = Color(0.17350006, 1, 0.13, 1)
+theme_override_constants/outline_size = 40
+theme_override_font_sizes/normal_font_size = 108
+text = "Chemistry Game"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1115170176]
+offset_left = 399.0
+offset_top = 423.0
+offset_right = 984.0
+offset_bottom = 620.0
+
+[node name="Start" type="Button" parent="VBoxContainer" unique_id=962161216]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "Start"
+
+[node name="Quit" type="Button" parent="VBoxContainer" unique_id=1548169536]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "Quit"
+
+[node name="Settings" type="Button" parent="VBoxContainer" unique_id=703692997]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "Settings"
